@@ -1,4 +1,4 @@
 ## Table of Contents
 
 ### The Basics
-Tool Usage: [selecting entities](too-select), [filtering selections](too-select-filter)
+Tool Usage: [selecting entities](tool-select), [filtering selections](tool-select-filter)
