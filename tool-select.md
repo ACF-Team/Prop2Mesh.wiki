@@ -1,1 +1,1 @@
-test
+Selecting entities is done with RIGHT CLICK
