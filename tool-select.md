@@ -1,1 +1,1 @@
-Selecting entities is done with RIGHT CLICK
+To select an entity directly, right click on it
