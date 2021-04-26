@@ -1,96 +1,118 @@
-**function** | `p2mCreate(nva)`
+# Creation Functions
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mCreate(nva)`
 **return** | `e`
 **args** |
 &nbsp; | `count`
 &nbsp; | `pos`
 &nbsp; | `ang`
+**example** | `MyP2M = p2mCreate(5, entity():pos(), entity():angles())`
 
 
-**function** | `p2mBuild(e:)`
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mBuild(e:)`
 **return** | `n`
 **args** |
 &nbsp; | `this`
+**description** | `Call after creating and pushing data`
+**example** | `MyP2M:p2mBuild()`
 
 
-**function** | `p2mSetModel(e:s)`
+---
+# Entity Functions
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mSetModel(e:s)`
 **return** | `void`
 **args** |
 &nbsp; | `model`
 
 
-**function** | `p2mSetNodraw(e:n)`
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mSetNodraw(e:n)`
 **return** | `void`
 **args** |
 &nbsp; | `bool`
 
 
-**function** | `p2mSetParent(e:e)`
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mSetParent(e:e)`
 **return** | `void`
 **args** |
 &nbsp; | `parent`
 
 
-**function** | `p2mSetPos(e:v)`
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mSetPos(e:v)`
 **return** | `void`
 **args** |
 &nbsp; | `pos`
 
 
-**function** | `p2mSetAng(e:a)`
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mSetAng(e:a)`
 **return** | `void`
 **args** |
 &nbsp; | `ang`
 
-
+---
+# Controller Functions
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mSetColor(e:nv)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
 &nbsp; | `color`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mSetColor(e:nxv4)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
 &nbsp; | `color`
 
 
-**function** | `p2mSetMaterial(e:ns)`
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mSetMaterial(e:ns)`
 **return** | `void`
 **args** |
 &nbsp; | `index`
 &nbsp; | `material`
 
 
-**function** | `p2mSetScale(e:nv)`
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mSetScale(e:nv)`
 **return** | `void`
 **args** |
 &nbsp; | `index`
 &nbsp; | `scale`
 
 
-**function** | `p2mSetUV(e:nn)`
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mSetUV(e:nn)`
 **return** | `void`
 **args** |
 &nbsp; | `index`
 &nbsp; | `uvs`
 
 
+---
+# Data Functions
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsrvannn)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -103,8 +125,9 @@
 &nbsp; | `bodygroup`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsrvannnr)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -118,8 +141,9 @@
 &nbsp; | `clips`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsrvavnnn)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -133,8 +157,9 @@
 &nbsp; | `bodygroup`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsrvavnnnr)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -149,8 +174,9 @@
 &nbsp; | `clips`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsva)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -159,8 +185,9 @@
 &nbsp; | `ang`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsvann)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -171,8 +198,9 @@
 &nbsp; | `renderflat`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsvannn)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -184,8 +212,9 @@
 &nbsp; | `bodygroup`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsvannnr)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -198,8 +227,9 @@
 &nbsp; | `clips`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsvannr)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -211,8 +241,9 @@
 &nbsp; | `clips`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsvav)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -222,8 +253,9 @@
 &nbsp; | `scale`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsvavnn)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -235,8 +267,9 @@
 &nbsp; | `renderflat`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsvavnnn)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -249,8 +282,9 @@
 &nbsp; | `bodygroup`
 
 
+| <!-- --> | <!-- --> |
+------------ | -------------
 **function** | `p2mPushModel(e:nsvavnnnr)`
------------- | -------------
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -264,8 +298,9 @@
 &nbsp; | `clips`
 
 
-**function** | `p2mPushModel(e:nsvavnnr)`
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mPushModel(e:nsvavnnr)`
 **return** | `void`
 **args** |
 &nbsp; | `index`
@@ -278,8 +313,9 @@
 &nbsp; | `clips`
 
 
-**function** | `p2mPushModel(e:nt)`
+| <!-- --> | <!-- --> |
 ------------ | -------------
+**function** | `p2mPushModel(e:nt)`
 **return** | `void`
 **args** |
 &nbsp; | `index`
