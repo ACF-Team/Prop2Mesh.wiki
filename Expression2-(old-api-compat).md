@@ -20,7 +20,7 @@ function entity p2mCreate(POS:vector,ANG:angle,UV,SCALE) {
 ```
 
 ```golo
-function void entity:p2mSetScale(SCALE) {
+function void entity:p2mSetMeshScale(SCALE) {
     This:p2mSetScale(1,vec(SCALE))
 }
 
