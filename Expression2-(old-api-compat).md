@@ -11,11 +11,33 @@ function entity p2mCreate(POS:vector,ANG:angle,UV) {
     return P2M
 }
 
-function entity p2mCreate(POS:vector,ANG:angle,UV,SCALE:vector) {
+function entity p2mCreate(POS:vector,ANG:angle,UV,SCALE) {
     local P2M = p2mCreate(1,POS,ANG)
     P2M:p2mSetUV(1,UV)
-    P2M:p2mSetScale(1,SCALE)
+    P2M:p2mSetScale(1,vec(SCALE))
     return P2M
+}
+```
+
+```golo
+function void entity:p2mSetScale(SCALE) {
+    This:p2mSetScale(1,vec(SCALE))
+}
+
+function void entity:p2mSetColor(COL:vector) {
+    This:p2mSetColor(1,COL)
+}
+
+function void entity:p2mSetColor(COL:vector4) {
+    This:p2mSetColor(1,COL)
+}
+
+function void entity:p2mSetMaterial(MAT:string) {
+    This:p2mSetMaterial(1,MAT)
+}
+
+function void entity:p2mHideModel(N) {
+    This:p2mSetNodraw(N)   
 }
 ```
 
