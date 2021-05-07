@@ -81,8 +81,4 @@ function void entity:p2mPushModel(MODEL:string,POS:vector,ANG:angle,SCALE:vector
 function void entity:p2mPushModel(MODEL:string,POS:vector,ANG:angle,SCALE:vector,RENDERINSIDE,RENDERFLAT,CLIPS:array) {
     This:p2mPushModel(1,MODEL,POS,ANG,SCALE,RENDERINSIDE,RENDERFLAT,CLIPS)
 }
-
-function void entity:p2mPushModel(DATA:table) {
-    This:p2mPushModel(1,DATA)
-}
 ```
