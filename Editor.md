@@ -3,9 +3,9 @@ The editor is a powerful tool allows full access and control over the prop2mesh 
 
 ![editor](https://user-images.githubusercontent.com/2807409/167637219-4be8725c-22be-4fa0-88a3-3c8176d4ef66.png)
 
+![overview](https://user-images.githubusercontent.com/2807409/167638258-ccc56cbb-ed62-40fa-a6fa-969400388599.png)
 
 ***
-
 ### Removing a specific part
 If you want to remove a part from the mesh data, you can do so by right clicking it in the list.
 
@@ -17,3 +17,7 @@ If you want to remove a part from the mesh data, you can do so by right clicking
 If you instead click _edit_, you can change various properties of the part.
 
 ![edit](https://user-images.githubusercontent.com/2807409/167637222-d23b7eee-7551-467d-b64b-f2fa04cbc04f.png)
+
+***
+### Notes
+All unconfirmed but valid changes will alter the text color of the related field, for text entry boxes you must press the enter key after editing. Changes must be confirmed via the button at the bottom.
