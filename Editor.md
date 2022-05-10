@@ -21,5 +21,9 @@ If you instead click _edit_, you can change various properties of the part.
 ![edit](https://user-images.githubusercontent.com/2807409/167637222-d23b7eee-7551-467d-b64b-f2fa04cbc04f.png)
 
 ***
+### Importing a custom model
+You can read about importing obj files (here)[.obj-import]
+
+***
 ### Notes
 All unconfirmed but valid changes will alter the text color of the related field, for text entry boxes you must press the enter key after editing. Changes must be confirmed and uploaded via the button at the bottom.
