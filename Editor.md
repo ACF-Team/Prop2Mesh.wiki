@@ -22,7 +22,7 @@ If you instead click _edit_, you can change various properties of the part.
 
 ***
 ### Importing a custom model
-You can read about importing obj files (here)[.obj-import]
+You can read about importing obj files [here](.obj-import)
 
 ***
 ### Notes
