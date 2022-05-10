@@ -43,7 +43,7 @@ This addon has full duplicator support. Various other tools can be used on the e
 * [Resizer](https://steamcommunity.com/sharedfiles/filedetails/?id=116892991) (can resize controllers, will also store **_scale_** data for selected props)
 
 
-## Supported prop manipulations
+## Supported properties
 
 When selecting props for conversion, these properties are saved by the tool and carried over to the mesh data.
 
