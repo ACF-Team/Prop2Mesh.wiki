@@ -49,7 +49,7 @@ This addon has full duplicator support. Various other tools can be used on the e
 
 ## Supported properties
 
-When selecting (supported entities)[#supported-entities] for conversion, these properties are saved by the tool and carried over to the mesh data.
+When selecting [supported entities](#supported-entities) for conversion, these properties are saved by the tool and carried over to the mesh data.
 
 * scale
 
