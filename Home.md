@@ -4,5 +4,19 @@ Welcome to the Prop2Mesh wiki!
 
 ## What is Prop2Mesh?
 
-The purpose of this addon is to reduce server entity counts and client draw calls by converting selections of props into one rendered model. It does this by storing a list of models, positions, angles and other information, and then combines the vertices of these models with their specific manipulations to generate a completely new model. It does not generate a collision mesh or hitbox.
+The purpose of this addon is to reduce server entity counts and client draw calls by converting selections of props into one rendered model. It does this by storing a list of models, positions, angles and other information, and then combines the vertices of these models with their specific manipulations to generate a completely new model. It does not generate a collision mesh or hitbox. Unfortunately these meshes are limited to one per material/color pair, however, any number of controllers can be stored on a single entity.
+
+## Basic usage steps
+
+1. left click with the tool to spawn an entity
+
+1. right click that entity to select it
+
+1. select props by right clicking them (or shift right click to area filter select)
+
+1. hover on spawned entity with the first option selected to add a controller *
+
+1. right click with the desired controller highlighted
+
+* alternatively, you can hold shift and left click to automatically add controllers for each color/material pair
 
