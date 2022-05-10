@@ -37,3 +37,8 @@ This addon has full duplicator support. Various other tools can be used on the e
 * [ColorMater](https://steamcommunity.com/sharedfiles/filedetails/?id=117567045)
 
 * [Proper Clipping](https://steamcommunity.com/sharedfiles/filedetails/?id=2256491552)
+
+* [Visual Clip](https://steamcommunity.com/sharedfiles/filedetails/?id=106753151)
+
+* [Resizer](https://steamcommunity.com/sharedfiles/filedetails/?id=116892991)
+
