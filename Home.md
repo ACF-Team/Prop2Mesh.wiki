@@ -53,4 +53,4 @@ When selecting props for conversion, these properties are saved by the tool and 
 
 * clips 
 
-## Controllers can be affected in further specific detail by using the [P2M Editor](Editor).
+**Controllers can be affected in further specific detail by using the [P2M Editor](Editor).**
