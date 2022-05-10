@@ -49,7 +49,7 @@ This addon has full duplicator support. Various other tools can be used on the e
 
 ## Supported properties
 
-When selecting [supported entities](#supported-entities) for conversion, these properties are saved by the tool and carried over to the mesh data.
+When selecting [supported entities](#supported-entities) for conversion, these properties set by other tools are saved and carried over to the mesh data.
 
 * scale
 
@@ -57,7 +57,24 @@ When selecting [supported entities](#supported-entities) for conversion, these p
 
 * clips 
 
-**Controllers and meshes can be affected in further specific detail by using the [P2M Editor](Editor).**
+**Controllers and meshes can be affected in further specific detail by using the [P2M Editor](Editor).** This is a full list of fields stored per part in the data:
+
+```
+prop        -- modelpath
+holo 	    -- modelpath
+objd        -- crc of uncompressed data
+
+pos 	    -- local pos
+ang 	    -- local ang
+
+scale       -- x y z scales
+bodygroup   -- mask
+vsmooth     -- unset to use model normals, 0 to use flat shading, degrees to calculate
+vinvert     -- flip normals
+vinside     -- render inside
+objn        -- prettyprint
+submodels   -- lookup table of bools that hides submeshes by index
+```
 
 ## Supported entities
 
