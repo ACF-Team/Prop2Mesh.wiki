@@ -4,7 +4,7 @@ Welcome to the Prop2Mesh wiki!
 
 ## What is Prop2Mesh?
 
-The purpose of this addon is to reduce server entity counts and client draw calls by converting selections of props into one rendered model. It does this by storing a list of models, positions, angles and other information, and then combines the vertices of these models with their specific manipulations to generate a completely new model. It does not generate a collision mesh or hitbox. Unfortunately these meshes are limited to one per material/color pair, however, any number of controllers can be stored on a single entity.
+The purpose of this addon is to reduce server entity counts and client draw calls by converting selections of props into one rendered model. It does this by storing a list of models, positions, angles and other information, and then combines the vertices of these models with their specific manipulations to generate a completely new model. It does not generate a collision mesh or hitbox. Unfortunately, these meshes are limited to one per material/color pair, however, any number of controllers can be stored on a single entity.
 
 ## Basic usage steps
 
@@ -20,3 +20,20 @@ The purpose of this addon is to reduce server entity counts and client draw call
 
 * alternatively, you can hold shift and left click to automatically add controllers for each color/material pair
 
+## Supported tools
+
+This addon has full duplicator support. Various other tools can be used on the entity to manipulate the attached controllers. These include:
+
+**Default Garry's Mod tools**
+
+* Remover (to remove controllers from the entity) 
+
+* Material (to set the material of a controller)
+
+* Colour (to set the color of a controller)
+
+**Third-party tools**
+
+* [ColorMater](https://steamcommunity.com/sharedfiles/filedetails/?id=117567045)
+
+* [Proper Clipping](https://steamcommunity.com/sharedfiles/filedetails/?id=2256491552)
