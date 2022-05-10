@@ -40,11 +40,11 @@ This addon has full duplicator support. Various other tools can be used on the e
 
 * [ColorMater](https://steamcommunity.com/sharedfiles/filedetails/?id=117567045)
 
-* [Proper Clipping](https://steamcommunity.com/sharedfiles/filedetails/?id=2256491552) (can clip controllers, will also store **_clip_** data for selected props)
+* [Proper Clipping](https://steamcommunity.com/sharedfiles/filedetails/?id=2256491552) (can clip controllers, will also store clip data for selected props)
 
-* [Visual Clip](https://steamcommunity.com/sharedfiles/filedetails/?id=106753151) (can clip controllers, will also store **_clip_** data for selected props)
+* [Visual Clip](https://steamcommunity.com/sharedfiles/filedetails/?id=106753151) (can clip controllers, will also store clip data for selected props)
 
-* [Resizer](https://steamcommunity.com/sharedfiles/filedetails/?id=116892991) (can resize controllers, will also store **_scale_** data for selected props)
+* [Resizer](https://steamcommunity.com/sharedfiles/filedetails/?id=116892991) (can resize controllers, will also store scale data for selected props)
 
 
 ## Supported properties
