@@ -61,3 +61,16 @@ When selecting [supported entities](#supported-entities) for conversion, these p
 
 ## Supported entities
 
+The following entity classes can be selected for mesh conversion. If you have a suggestion for more support, please open an issue.
+
+* sent_prop2mesh_legacy
+
+* prop_physics
+
+* acf_armor 
+
+* gmod_wire_hologram
+
+* starfall_hologram
+
+
