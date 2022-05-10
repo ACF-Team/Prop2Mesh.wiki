@@ -49,7 +49,7 @@ This addon has full duplicator support. Various other tools can be used on the e
 
 ## Supported properties
 
-When selecting props for conversion, these properties are saved by the tool and carried over to the mesh data.
+When selecting (supported entities)[#supported-entities] for conversion, these properties are saved by the tool and carried over to the mesh data.
 
 * scale
 
@@ -58,3 +58,6 @@ When selecting props for conversion, these properties are saved by the tool and 
 * clips 
 
 **Controllers and meshes can be affected in further specific detail by using the [P2M Editor](Editor).**
+
+## Supported entities
+
