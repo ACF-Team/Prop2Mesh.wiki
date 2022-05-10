@@ -26,11 +26,15 @@ This addon has full duplicator support. Various other tools can be used on the e
 
 **Default Garry's Mod tools**
 
-* Remover (to remove controllers from the entity) 
+* Remover (to remove controllers from the entity)
 
+![remover](https://user-images.githubusercontent.com/2807409/167635040-6382d88a-9a77-4408-bb4a-8c92a0b36e4a.png)
 * Material (to set the material of a controller)
 
-* Colour (to set the color of a controller)
+![material](https://user-images.githubusercontent.com/2807409/167635038-ca3de2f5-6ed3-459d-ad03-45faba44424d.png)
+* Color (to set the color of a controller)
+
+![color](https://user-images.githubusercontent.com/2807409/167635034-6bbed545-2bcc-49f1-9742-919b380608c4.png)
 
 **Third-party tools**
 
