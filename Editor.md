@@ -15,4 +15,5 @@ If you want to remove a part from the mesh data, you can do so by right clicking
 ***
 ### Modifying a specific part
 If you instead click _edit_, you can change various properties of the part.
+
 ![edit](https://user-images.githubusercontent.com/2807409/167637222-d23b7eee-7551-467d-b64b-f2fa04cbc04f.png)
