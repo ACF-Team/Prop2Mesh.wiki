@@ -1,5 +1,5 @@
 ### Opening the editor
-The editor is a powerful tool allows full access and control over the prop2mesh entity, controllers, and all contained model data. It can be opened via the context menu (hold C, right click on the entity).
+The editor is a powerful tool that allows full access and control over the prop2mesh entity, controllers, and all contained model data. It can be opened via the context menu (hold C, right click on the entity).
 
 ![editor](https://user-images.githubusercontent.com/2807409/167637219-4be8725c-22be-4fa0-88a3-3c8176d4ef66.png)
 
