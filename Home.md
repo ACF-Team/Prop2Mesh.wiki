@@ -84,6 +84,8 @@ The following entity classes can be selected for mesh conversion. If you have a 
 
 * prop_physics
 
+* prop_effect
+
 * acf_armor 
 
 * gmod_wire_hologram
