@@ -1,6 +1,9 @@
 # Enabling
-It should be enabled by default, but if not, to enable the extension you must enter this command into the server's console
-**wire_expression2_extension enable prop2mesh**
+It should be enabled by default, but if not, to enable or disable the extension you must enter either of these commands into the server's console:
+
+**`wire_expression2_extension_enable prop2mesh`**
+
+**`wire_expression2_extension_disable prop2mesh`**
 
 # Creation Functions
 | <!-- --> | <!-- --> |
