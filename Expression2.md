@@ -1,4 +1,4 @@
-# Enabling
+# Enabling E2 Support
 It should be enabled by default, but if not, to enable or disable the extension you must enter either of these commands into the server's console:
 
 **`wire_expression2_extension_enable prop2mesh`**
